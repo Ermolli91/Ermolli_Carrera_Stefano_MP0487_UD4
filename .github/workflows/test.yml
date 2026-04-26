@@ -37,7 +37,7 @@ jobs:
     - name: Test with pytest
       run: |
         pip install pytest pytest-cov
-        pytest testMenu.py testDeposit.py testWithdrawal.py
+        coverage run -m pytest testMenu.py testDeposit.py testWithdrawal.py
     - name: Generate Coverage Report  
       run: |  
         coverage report -m
